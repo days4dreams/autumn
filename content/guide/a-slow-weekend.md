@@ -1,5 +1,6 @@
 ---
 title: A slow weekend at Autumn House
+seo_title: A Slow Weekend in Alnwick | Autumn House
 date: 2026-11-20
 category: get-to-know
 summary: Two days in Alnwick at an easy pace: books, gardens, kippers and a pint by the fire.

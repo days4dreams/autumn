@@ -4,6 +4,7 @@
  * The photo grid takes any number of photos: add a line to $housePhotos.
  */
 $title = 'The House: a two-bedroom cottage in Alnwick';
+$seoTitle = "Two-Bedroom Holiday Cottage in Alnwick | Autumn House";   // the title for Google and sharing
 $description = 'A two-bedroom holiday cottage in Alnwick, a short walk from Alnwick Castle and The Alnwick Garden, with a modern kitchen and bathroom and gardens front and back.';
 $ogImage = '/images/house/kitchen.jpg';
 $ogImageAlt = 'The kitchen at Autumn House';

@@ -1,5 +1,6 @@
 ---
 title: Green is good at Autumn House
+seo_title: Green Stays in Alnwick | Autumn House
 date: 2026-11-21
 category: get-to-know
 summary: Small ways we look after the planet at Autumn House, and how you can join in during your stay.

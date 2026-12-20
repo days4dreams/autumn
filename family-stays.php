@@ -4,6 +4,7 @@
  * The questions near the bottom come from content/faqs.md (those marked "show on: family").
  */
 $title = 'Family-friendly cottage in Alnwick';
+$seoTitle = "Family Holiday Accommodation in Alnwick | Autumn House";   // the title for Google and sharing
 $description = 'Family holidays in Alnwick: a two-bedroom cottage sleeping four, with a travel cot, games and books, close to the castle, gardens and coast.';
 $ogImage = '/images/family/double-bedroom.jpg';
 $ogImageAlt = 'The double bedroom with gingham bedding';

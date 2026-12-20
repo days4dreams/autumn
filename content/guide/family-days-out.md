@@ -1,5 +1,6 @@
 ---
 title: Family days out from Autumn House
+seo_title: Family Days Out near Alnwick | Autumn House
 date: 2026-11-14
 category: local-area
 summary: Castles, gardens, swimming and a bookshop with its own children's corner, all close to Autumn House.

@@ -7,6 +7,7 @@
  * The form's wording and choices are written straight in below: edit them here.
  */
 $title = 'Enquire about your stay';
+$seoTitle = "Enquire: Holiday Accommodation in Alnwick | Autumn House";   // the title for Google and sharing
 $description = 'Get in touch with Lauren and David about staying at Autumn House in Alnwick: dates, family stays, hampers and special occasions.';
 $ogImage = '/images/house/kitchen-window.jpg';
 $ogImageAlt = 'The kitchen window at Autumn House';

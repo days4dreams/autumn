@@ -1,5 +1,6 @@
 ---
 title: Where to eat in and around Alnwick
+seo_title: Where to Eat in Alnwick | Autumn House
 date: 2026-11-18
 category: local-area
 summary: Our favourite places to eat, from treetop dinners to beachside pizza and a slice of something sweet.

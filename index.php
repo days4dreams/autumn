@@ -5,6 +5,7 @@
  * Change the path to swap a photo; the description is for people who can't see it.
  */
 $title = '';   // the homepage uses the site name and tagline as its title
+$seoTitle = "Holiday Accommodation in Alnwick | Autumn House";   // the title for Google and sharing
 $description = 'A two-bedroom stone cottage in Alnwick, sleeping four, a short walk from the castle, The Alnwick Garden and Barter Books. Book direct.';
 $overPhoto = true;
 require __DIR__ . '/includes/content.php';

@@ -1,5 +1,6 @@
 ---
 title: Our favourite walks near Alnwick
+seo_title: Walks near Alnwick | Autumn House
 date: 2026-11-16
 category: local-area
 summary: Riverside parkland, a clifftop castle and a beach stroll, all within twenty minutes of Autumn House.
