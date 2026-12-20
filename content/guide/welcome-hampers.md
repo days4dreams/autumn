@@ -1,5 +1,6 @@
 ---
 title: Welcome hampers at Autumn House
+seo_title: Welcome Hampers for Your Alnwick Stay | Autumn House
 date: 2026-11-22
 category: news
 summary: Arrive to breakfast, a celebration or the best of Northumberland, waiting for you on the kitchen table.

@@ -4,6 +4,7 @@
  * the whole site); this page shows all of them, in their groups.
  */
 $title = 'FAQs';
+$seoTitle = "FAQs: Holiday Cottage in Alnwick | Autumn House";   // the title for Google and sharing
 $description = 'Answers to common questions about staying at Autumn House in Alnwick: check-in, parking, the house, families and booking direct.';
 $ogImage = '/images/home/coffee-table.jpg';
 $ogImageAlt = 'Books on the coffee table in the sitting room';

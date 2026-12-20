@@ -4,6 +4,7 @@
  * Headings are <h2>, paragraphs <p>, lists <ul><li>.
  */
 $title = 'Terms';
+$seoTitle = "Booking Terms | Autumn House";   // the title for Google and sharing
 $description = 'Booking terms for Autumn House: check-in times, payment, cancellations, deposits and house rules.';
 $ogImage = '/images/home/living-room-fire.jpg';
 $ogImageAlt = 'The sitting room at Autumn House, with the stove lit';

@@ -20,7 +20,10 @@ if ($slug !== '' && $post === null) {
 /* ---------------------------------------------------------------- */
 if ($post !== null):
     $title = $post['title'];
+    $seoTitle = $post['seo_title'] ?? '';   // the title for Google, set in the post's file
     $description = $post['summary'];
+    $plainTitle = html_entity_decode(strip_tags(markdown_line($post['title'])), ENT_QUOTES, 'UTF-8');
+    $breadcrumbs = ['/' => 'Home', '/the-guide' => 'The Guide', $post['url'] => $plainTitle];
     if (preg_match('#^/images/#', $post['image']) && is_file(__DIR__ . $post['image'])) {
         $ogImage = $post['image'];
         $ogImageAlt = $post['image_alt'];
@@ -96,6 +99,7 @@ $posts = ($category !== '') ? guide_posts_in($category) : guide_posts();
 $ogImage = '/images/home/coffee-table.jpg';
 $ogImageAlt = 'Books on the coffee table in the sitting room';
 $title = ($category !== '') ? $guideCategories[$category] . ' | The Guide' : 'The Guide: things to do in Alnwick';
+$seoTitle = ($category === '') ? "Things to Do in Alnwick: Visitor Guide | Autumn House" : '';   // the title for Google and sharing
 $description = 'Our guide to Alnwick and Northumberland: where to eat, where to walk, family days out and news from Autumn House.';
 $overPhoto = true;
 require __DIR__ . '/includes/head.php';
